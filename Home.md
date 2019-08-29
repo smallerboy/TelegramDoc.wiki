@@ -21,5 +21,6 @@ TGImageDownloadActor
 telegraph = [[TGTelegraph alloc] init];  
 app入口的root类  
 在TGRootController.m的init方法中可以添加自定义controller  
-TGPresentation
- 
+TGPresentation页面配置类  
+
+TGMainTabsController
