@@ -18,5 +18,7 @@ _deviceProximityListeners.emptyStateChanged = ^(bool listenersExist)
 TGImageDownloadActor
 
 //状态引擎
-telegraph = [[TGTelegraph alloc] init];
+telegraph = [[TGTelegraph alloc] init];  
+app入口的root类  
+在TGRootController.m的init方法中可以添加自定义controller
  
