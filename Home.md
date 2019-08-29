@@ -23,4 +23,5 @@ app入口的root类
 在TGRootController.m的init方法中可以添加自定义controller  
 TGPresentation页面配置类  
 
-TGMainTabsController
+TGMainTabsController  
+- (void)setSelectedIndex:(NSUInteger)selectedIndex 修改启动选中的index
