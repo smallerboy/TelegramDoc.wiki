@@ -13,5 +13,10 @@ _deviceProximityListeners.emptyStateChanged = ^(bool listenersExist)
 - (NSString *)dataCachePath {
     return [TGAppDelegate cachePath];
 }  
+
 图片下载管理类  
-TGImageDownloadActor 
+TGImageDownloadActor
+
+//状态引擎
+telegraph = [[TGTelegraph alloc] init];
+ 
