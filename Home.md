@@ -5,3 +5,11 @@ Welcome to the TelegramDoc wiki!
 1.1 感应器监控方法 line[572-602]  
 _deviceProximityListeners = [[TGHolderSet alloc] init];  
 _deviceProximityListeners.emptyStateChanged = ^(bool listenersExist)
+
+文件存储:  
+- (NSString *)dataStoragePath {
+    return [TGAppDelegate documentsPath];
+}  
+- (NSString *)dataCachePath {
+    return [TGAppDelegate cachePath];
+}
